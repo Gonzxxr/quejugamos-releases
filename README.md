@@ -11,5 +11,6 @@ Bajá el instalador de la [última versión](../../releases/latest):
 
 - **Windows:** `QueJugamos-Setup-<versión>.exe`. Como no está firmado, Windows muestra *"Windows protegió tu PC"*:
   tocá **Más información → Ejecutar de todas formas**.
-- **Linux:** `QueJugamos-<versión>.AppImage`. Dale permiso de ejecución (`chmod +x`) y abrilo. En algunas distros hace
-  falta `libfuse2`.
+- **Linux:** `QueJugamos-<versión>.AppImage`. Dale permiso de ejecución (`chmod +x`) y abrilo. Si dice
+  *"AppImages require FUSE to run"*, instalá FUSE 2: `sudo apt install libfuse2t64` (Ubuntu 24.04),
+  `sudo apt install libfuse2` (Ubuntu 22.04/Debian), `sudo pacman -S fuse2` (Arch) o `sudo dnf install fuse-libs` (Fedora).
